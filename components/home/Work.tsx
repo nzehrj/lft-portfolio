@@ -19,7 +19,7 @@ const projects = [
     desc: 'A gaming tournament platform with seamless player registration, automated knockout fixtures, and live match tracking.',
     tags: ['Next.js', 'TypeScript', 'Full-Stack'],
     image: '/images/seasonoflegend.png',
-    href: 'https://fixture.seasonoflegends.com',
+    href: 'https://seasonoflegends.com',
     date: 'June to October 2026',
     featured: false,
   },

@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans, Instrument_Serif } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/layout/Navbar'
 import Footer from '@/components/layout/Footer'
+import ScrollToTop from '@/components/layout/ScrollToTop'
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
@@ -22,8 +23,15 @@ const instrument = Instrument_Serif({
 export const metadata: Metadata = {
   title: 'Lemonade Fizz Tech — Web Development Studio',
   description:
-    'Nigerian web development studio building fast, scalable, and beautifully designed digital products. Full-stack development, eCommerce, and UI/UX design.',
-  keywords: ['web development', 'Nigeria', 'Next.js', 'React', 'full-stack', 'Lemonade Fizz Tech'],
+    'Nigerian web development studio building fast, scalable, and beautifully designed digital products. Full-stack development, eCommerce, UI/UX design.',
+  keywords: [
+    'web development',
+    'Nigeria',
+    'Next.js',
+    'React',
+    'full-stack',
+    'Lemonade Fizz Tech',
+  ],
   authors: [{ name: 'Rejoice Nzeh' }],
   openGraph: {
     title: 'Lemonade Fizz Tech — Web Development Studio',
@@ -40,6 +48,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${jakarta.variable} ${instrument.variable}`}>
       <body>
+        <ScrollToTop />
         <Navbar />
         <main>{children}</main>
         <Footer />

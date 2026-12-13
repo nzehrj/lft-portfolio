@@ -16,7 +16,7 @@ const projects = [
     desc: 'A competitive gaming tournament platform that streamlines player registration, automates knockout fixtures, and delivers real-time match updates and standings.',
     tags: ['Next.js', 'TypeScript', 'Full-Stack', 'VPS'],
     image: '/images/seasonoflegend.png',
-    href: 'https://fixture.seasonoflegends.com',
+    href: 'https://seasonoflegends.com',
     type: 'Tournament Platform',
     featured: false,
   },
