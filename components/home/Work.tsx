@@ -9,7 +9,7 @@ const projects = [
 
   {
     title: 'Ammarco Travels',
-    desc: 'A travel agency website paired with an office management system for staff monitoring and client records, built as a connected subdomain that pulls from the main site.',
+    desc: 'A unified travel agency platform pairing a public-facing website with an integrated office management system for client records, bookings, and staff monitoring.',
     tags: ['Next.js', 'TypeScript', 'Full-Stack'],
     image: '/images/ammarco.png',
     href: 'https://ammarcotravelsltd.com',
