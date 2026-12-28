@@ -6,6 +6,15 @@ import Link from 'next/link'
 import { fadeUp, stagger, viewportOnce } from '@/lib/animations'
 
 const projects = [
+
+  {
+    title: 'Ammarco Travels',
+    desc: 'A travel agency website paired with an office management system for staff monitoring and client records, built as a connected subdomain that pulls from the main site.',
+    tags: ['Next.js', 'TypeScript', 'Full-Stack'],
+    image: '/images/ammarco.png',
+    href: 'https://ammarcotravelsltd.com',
+    featured: true,
+  },
   {
     title: 'Path to Success International Academy',
     desc: 'A complete school management system and public website featuring student records, a fees tracker, report card generation, and a moderated student-to-teacher questions section.',
